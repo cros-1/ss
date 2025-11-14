@@ -1,0 +1,42 @@
+{
+  "appearance": {
+    "pageBg": "#0d0d0d",
+    "text": "#ffffff",
+    "btnBg": "#444444",
+    "btnText": "#ffffff",
+    "btnShadow": "#111111",
+    "accent": "#00eaff",
+    "font": "sans-serif"
+  },
+  "ads": {
+    "text": ""
+  },
+  "links": [
+    {
+      "title": "الجدول",
+      "icon": "📅",
+      "url": "#"
+    },
+    {
+      "title": "حجز الإجازات",
+      "icon": "📝",
+      "url": "#"
+    },
+    {
+      "title": "التشييك اليومي",
+      "icon": "✔️",
+      "url": "#"
+    },
+    {
+      "title": "تبديل المناوبات",
+      "icon": "🔄",
+      "url": "#"
+    },
+    {
+      "title": "الاقتراحات",
+      "icon": "💡",
+      "url": "#"
+    }
+  ],
+  "showcase": []
+}
